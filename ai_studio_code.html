@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduShop - Nền tảng Dạy và Học toàn diện</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        :root {
+            --primary-red: #991b1b; 
+            --light-red-bg: #FEE2E2;
+            --dark-text: #1F2937;
+        }
+        .bg-primary-red { background-color: var(--primary-red); }
+        .text-primary-red { color: var(--primary-red); }
+        .border-primary-red { border-color: var(--primary-red); }
+        .bg-light-red { background-color: var(--light-red-bg); }
+        .transition-all { transition: all 0.3s ease-in-out; }
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            transition: border-color 0.2s;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-red);
+            box-shadow: 0 0 0 2px rgba(153, 27, 27, 0.2);
+        }
+        .aspect-video {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+        }
+        .aspect-video iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-dark-text">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="https://hcdigiz.com/demo/checknow/wp-content/uploads/2025/08/logo-main-vertical.png" alt="EduShop Logo" class="h-10">
+            </div>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#features" class="hover:text-primary-red transition-all">Tính năng</a>
+                <a href="#benefits" class="hover:text-primary-red transition-all">Lợi ích</a>
+                <a href="#cta-form" class="bg-primary-red text-white px-6 py-2 rounded-full hover:opacity-90 transition-all">Đăng ký ngay</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO SECTION ===== -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">Nền tảng dạy và học toàn diện cho mọi nhà giáo dục.</h1>
+                        <p class="text-lg text-gray-600 mb-8">Mở lớp, tạo đề thi, và tiếp cận hàng ngàn học viên. EduShop cung cấp công cụ mạnh mẽ để Cơ sở đào tạo và Giáo viên dễ dàng số hóa bài giảng, quản lý lớp học và gia tăng thu nhập.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><svg class="w-6 h-6 text-primary-red mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span><span class="font-bold">Xây dựng khóa học</span> & ngân hàng đề thi online chuyên nghiệp.</span></li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-primary-red mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span><span class="font-bold">Quản lý lớp học</span> và theo dõi tiến độ học viên tự động.</span></li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-primary-red mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg><span><span class="font-bold">Tích hợp ví điện tử</span> giúp tự động hóa việc thu học phí và quản lý doanh thu.</span></li>
+                        </ul>
+                    </div>
+
+                    <div id="cta-form" class="bg-white p-8 rounded-xl shadow-2xl">
+                        <div class="mb-6 text-center bg-light-red p-6 rounded-xl border-2 border-dashed border-primary-red">
+                           <p class="font-extrabold text-primary-red text-2xl leading-tight">Sử dụng MIỄN PHÍ 30 ngày</p>
+                           <p class="text-base text-gray-700 mt-2 font-medium">Dành cho Cơ sở Đào tạo & Giáo viên</p>
+                        </div>
+                        <h2 class="text-2xl font-bold text-center mb-6">Đăng ký để bắt đầu</h2>
+                        <form action="#" method="POST" class="space-y-4">
+                            <div><label for="name" class="font-medium text-gray-700">Họ và tên</label><input type="text" id="name" name="name" class="form-input mt-1" placeholder="Nguyễn Văn A" required></div>
+                            <div><label for="phone" class="font-medium text-gray-700">Số điện thoại</label><input type="tel" id="phone" name="phone" class="form-input mt-1" placeholder="09xxxxxxxx" required></div>
+                            <div><label for="entity" class="font-medium text-gray-700">Bạn là</label><select id="entity" name="entity" class="form-input mt-1"><option>Giáo viên</option><option>Cơ sở Đào tạo</option></select></div>
+                            <button type="submit" class="w-full bg-primary-red text-white py-3 rounded-lg font-semibold text-lg hover:opacity-90 transition-all shadow-lg">Nhận 30 ngày dùng thử</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== PAIN POINTS SECTION - UPDATED ===== -->
+        <section id="benefits" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Bạn đang tốn quá nhiều thời gian cho việc quản lý thay vì giảng dạy?</h2>
+                    <p class="text-gray-600 mt-4 max-w-3xl mx-auto">EduShop giúp bạn tự động hóa những công việc tốn thời gian, để bạn tập trung vào điều quan trọng nhất: chất lượng bài giảng.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center p-8 bg-gray-50 rounded-xl hover:shadow-xl transition-all"><div class="flex items-center justify-center bg-light-red h-20 w-20 rounded-full mx-auto mb-6"><svg class="w-10 h-10 text-primary-red" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v11.494m-9-5.747h18" /></svg></div><h3 class="text-xl font-bold mb-2">Tạo & Phân phối Tài liệu</h3><p class="text-gray-600">Khó khăn trong việc tạo đề thi online, chia sẻ bài giảng và tài liệu cho nhiều lớp học.</p></div>
+                    <div class="text-center p-8 bg-gray-50 rounded-xl hover:shadow-xl transition-all"><div class="flex items-center justify-center bg-light-red h-20 w-20 rounded-full mx-auto mb-6"><svg class="w-10 h-10 text-primary-red" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.653-.125-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.653.125-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg></div><h3 class="text-xl font-bold mb-2">Quản lý Học viên & Lớp học</h3><p class="text-gray-600">Sổ sách lộn xộn, khó theo dõi tiến độ học tập của từng học viên, mất thời gian điểm danh.</p></div>
+                    <div class="text-center p-8 bg-gray-50 rounded-xl hover:shadow-xl transition-all"><div class="flex items-center justify-center bg-light-red h-20 w-20 rounded-full mx-auto mb-6"><svg class="w-10 h-10 text-primary-red" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /></svg></div><h3 class="text-xl font-bold mb-2">Mở rộng & Tăng thu nhập</h3><p class="text-gray-600">Khó tiếp cận học viên mới, hạn chế về địa lý, quy trình thu học phí thủ công.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURES SECTION - UPDATED ===== -->
+        <section id="features" class="py-20 bg-light-red">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16"><h2 class="text-3xl md:text-4xl font-bold">EduShop: Trợ lý đắc lực cho mọi nhà giáo dục</h2></div>
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div class="aspect-video rounded-lg shadow-2xl overflow-hidden">
+                        <iframe 
+                            src="https://www.youtube.com/embed/AlsKWWVNDUA" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="space-y-8">
+                        <div><h3 class="text-xl font-bold mb-2">Tạo khóa học & Đề thi chuyên nghiệp</h3><p class="text-gray-600">Dễ dàng xây dựng bài giảng video, tạo bộ đề thi trắc nghiệm và tự luận với ngân hàng câu hỏi đa dạng, giao bài tập và chấm điểm tự động.</p></div>
+                        <div><h3 class="text-xl font-bold mb-2">Quản lý lớp học thông minh</h3><p class="text-gray-600">Tổ chức lớp học online, quản lý danh sách học viên, theo dõi tiến độ học tập chi tiết và tương tác hiệu quả qua hệ thống thông báo.</p></div>
+                        <div><h3 class="text-xl font-bold mb-2">Hệ thống Ví & Thanh toán tự động</h3><p class="text-gray-600">Tự động hóa việc thu học phí qua ví điện tử tích hợp. Dễ dàng quản lý doanh thu, xem lịch sử giao dịch và rút tiền một cách minh bạch.</p></div>
+                        <div><h3 class="text-xl font-bold mb-2">Tiếp cận hàng ngàn học viên</h3><p class="text-gray-600">Đưa khóa học của bạn lên nền tảng EduShop, tiếp cận cộng đồng học viên tiềm năng trên cả nước mà không tốn chi phí marketing.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== FINAL CTA - UPDATED ===== -->
+        <section class="text-white" style="background: linear-gradient(to right, #7f1d1d, #b91c1c);">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold">Sẵn sàng nâng tầm sự nghiệp giảng dạy của bạn?</h2>
+                <p class="text-lg opacity-80 mt-4 mb-8 max-w-2xl mx-auto">Tham gia cộng đồng giáo viên và các trung tâm đào tạo hàng đầu trên EduShop ngay hôm nay.</p>
+                <a href="#cta-form" class="bg-white text-primary-red px-10 py-4 rounded-full font-bold text-xl hover:bg-gray-200 transition-all shadow-xl transform hover:scale-105 inline-block">Bắt đầu 30 ngày MIỄN PHÍ</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER - UPDATED ===== -->
+    <footer class="bg-dark-text text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left mb-6 md:mb-0">
+                    <p class="font-bold text-lg">&copy; 2025 EduShop. All Rights Reserved.</p>
+                    <p class="text-gray-400 mt-1">Tri thức trong tầm tay</p>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-all">Tính năng</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-all">Lợi ích</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-all">Đăng ký</a>
+                </div>
+                 <div class="flex items-center space-x-6 mt-6 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.345 4.51c.636-.247 1.363-.416 2.427-.465C9.805 4.012 10.16 4 12.315 4h.001zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-.5a1.25 1.25 0 100-2.5 1.25 1.25 0 000 2.5z" clip-rule="evenodd" /></svg></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.582 6.184a2.5 2.5 0 00-1.76-1.761C18.254 4 12 4 12 4s-6.254 0-7.822.423a2.5 2.5 0 00-1.76 1.761C2 7.747 2 12 2 12s0 4.253.42 5.816a2.5 2.5 0 001.76 1.761C5.746 20 12 20 12 20s6.254 0 7.822-.423a2.5 2.5 0 001.76-1.761C22 16.253 22 12 22 12s0-4.253-.418-5.816zM9.5 15.5v-7l6 3.5-6 3.5z" /></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
